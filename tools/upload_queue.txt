@@ -2,5 +2,3 @@
 # A line moves to tools/uploaded.txt (with the YouTube id) once it is uploaded.
 what-if-death-star.mp4 what-if-death-star.txt
 what-if-neutron-star-spoon.mp4 what-if-neutron-star-spoon.txt
-what-if-grow-1cm.mp4 what-if-grow-1cm.txt
-what-if-ocean-lemonade.mp4 what-if-ocean-lemonade.txt
