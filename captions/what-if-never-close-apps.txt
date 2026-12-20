@@ -1,0 +1,35 @@
+WHAT IF YOU NEVER CLOSED YOUR APPS? – captions / post texts
+
+YouTube title:
+What If You Never Closed Your Apps? 📱🔋 #shorts
+
+YouTube description:
+Nothing. Your phone already freezes them in the background. Swiping them away can even cost more battery. 🔋
+Don't try this at home.
+
+#whatif #phone #battery #apps #iphone #android #techmyths #science #shorts
+
+Made with the help of AI tools.
+
+TikTok / Instagram caption:
+What if you never closed your apps? 📱 Spoiler: nothing. Swiping them away can even cost MORE battery. Be honest – do YOU close all your apps? 👇
+#whatif #phone #battery #apps #techmyths #science #cartoon
+Made with the help of AI tools.
+
+Narration (captioned):
+- "What if you never closed your apps?"
+- "Nothing. Your phone already freezes them in the background."   (counter: Apps closed today: 0 → 412)
+- "Swiping them away can even cost more battery."   (counter: Battery: 41% → 3%)
+
+Facts / sources:
+- Apple (iPhone User Guide / support): apps in the background are suspended; force-quit an app only if it
+  doesn't respond. Google's Android guidance: the system manages background apps; swiping them away isn't
+  needed to save battery.
+- Relaunching an app from scratch (cold start) uses more CPU and energy than resuming a suspended one, so
+  constantly force-closing can cost a little more battery ("can even" – it depends on the app).
+- Exception: an app that keeps working in the background (navigation, a buggy app) can drain the battery –
+  that's when closing helps. The video keeps the general rule.
+
+Dialogue:
+THEO: "Don't try this at home."   (spoken in the outro)
+THEO: "Close it?"   (last line – the video loops back to the first frame)
