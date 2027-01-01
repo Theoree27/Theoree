@@ -1,70 +1,89 @@
 [
- {
-  "channel": "theo",
-  "file": "videos/what-if-sneeze-in-space.mp4",
-  "title": "What If You Sneezed at Full Power in Space? 🤧🚀 #shorts",
-  "description": "A sneeze can blast out at up to about 160 km/h – and in space nothing slows you down. So does Timmy rocket backwards? Not quite: that puff of air weighs about a gram, Timmy and his suit over 120 kilos. He drifts back slower than a snail… and the spray goes straight onto his visor. 🤧\nWould you risk a sneeze in space?\n\n#science #space #physics #astronaut #newton #whatif #didyouknow #shorts\n\nMade with the help of AI tools.",
-  "tags": [
-   "whatif",
-   "space",
-   "physics",
-   "science",
-   "astronaut",
-   "newton",
-   "didyouknow",
-   "shorts"
-  ],
-  "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/what-if-sneeze-in-space.mp4"
- },
- {
-  "channel": "kumpel",
-  "file": "videos/kumpelnoob-el-silbon.mp4",
-  "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-el-silbon.mp4",
-  "title": "EL SILBÓN pfeift… und du bist Giga-cooked 😱 #shorts",
-  "description": "Das Grusel-Glücksrad landet auf der Banshee… doch dann pfeift jemand, und das Rad dreht sich von allein. 🎶\nEL SILBÓN – der Pfeifer aus Venezuela. 6 Meter groß, dürr wie ein Ast, mit einem Sack voller Knochen. 💀\nDie wichtigste Regel: Klingt das Pfeifen nah, ist er weit weg. Klingt es leise und weit weg… steht er direkt hinter dir.\n\nWelches Monster soll als Nächstes ins Rad? 👇\n\n#elsilbon #gruselig #horror #monster #noob #mythen #shorts",
-  "tags": [
-   "el silbon",
-   "gruselig",
-   "horror",
-   "monster",
-   "noob",
-   "mythen",
-   "grusel glücksrad",
-   "shorts"
-  ]
- },
- {
-  "channel": "kumpel",
-  "file": "videos/kumpelnoob-spickzettel.mp4",
-  "title": "47 Spickzettel für die Mathearbeit… 😳 #shorts",
-  "description": "Noob hat null gelernt. Also schreibt er 47 Spickzettel – im Ärmel, im Schuh, unter der Mütze. Bis 3 Uhr nachts. 📝\nAber dann sieht Frau Krause ALLES… und Noob ist cooked. Oder? 😅\n\nHast du schon mal einen Spickzettel geschrieben? 👇\n\n#noob #schule #mathe #spickzettel #lustig #animation #shorts",
-  "tags": [
-   "noob",
-   "schule",
-   "mathe",
-   "spickzettel",
-   "lustig",
-   "animation",
-   "shorts",
-   "deutsch"
-  ],
-  "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-spickzettel.mp4"
- },
- {
-  "channel": "kumpel",
-  "file": "videos/kumpelnoob-baba-jaga.mp4",
-  "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-baba-jaga.mp4",
-  "title": "BABA JAGA hat dich gesehen… du bist ultra cooked 😱 #shorts",
-  "description": "Das Grusel-Glücksrad dreht sich… und landet auf Baba Jaga. 🧙‍♀️\nEine Hütte auf Hühnerbeinen, ein Zaun aus Knochen – und Noob steht mit Oma Britta mitten im Wald. 🐔🦴\nWas kann sie? Und wie überlebst du sie? Schau bis zum Ende!\n\nWelches Monster soll als Nächstes ins Rad? 👇\n\n#babajaga #gruselig #horror #monster #noob #mythen #shorts",
-  "tags": [
-   "baba jaga",
-   "gruselig",
-   "horror",
-   "monster",
-   "noob",
-   "mythen",
-   "grusel glücksrad",
-   "shorts"
-  ]
- }
+  {
+    "channel": "theo",
+    "file": "videos/what-if-sneeze-in-space.mp4",
+    "title": "What If You Sneezed at Full Power in Space? 🤧🚀 #shorts",
+    "description": "A sneeze can blast out at up to about 160 km/h – and in space nothing slows you down. So does Timmy rocket backwards? Not quite: that puff of air weighs about a gram, Timmy and his suit over 120 kilos. He drifts back slower than a snail… and the spray goes straight onto his visor. 🤧\nWould you risk a sneeze in space?\n\n#science #space #physics #astronaut #newton #whatif #didyouknow #shorts\n\nMade with the help of AI tools.",
+    "tags": [
+      "whatif",
+      "space",
+      "physics",
+      "science",
+      "astronaut",
+      "newton",
+      "didyouknow",
+      "shorts"
+    ],
+    "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/what-if-sneeze-in-space.mp4"
+  },
+  {
+    "channel": "kumpel",
+    "file": "videos/kumpelnoob-el-silbon.mp4",
+    "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-el-silbon.mp4",
+    "title": "EL SILBÓN pfeift… und du bist Giga-cooked 😱 #shorts",
+    "description": "Das Grusel-Glücksrad landet auf der Banshee… doch dann pfeift jemand, und das Rad dreht sich von allein. 🎶\nEL SILBÓN – der Pfeifer aus Venezuela. 6 Meter groß, dürr wie ein Ast, mit einem Sack voller Knochen. 💀\nDie wichtigste Regel: Klingt das Pfeifen nah, ist er weit weg. Klingt es leise und weit weg… steht er direkt hinter dir.\n\nWelches Monster soll als Nächstes ins Rad? 👇\n\n#elsilbon #gruselig #horror #monster #noob #mythen #shorts",
+    "tags": [
+      "el silbon",
+      "gruselig",
+      "horror",
+      "monster",
+      "noob",
+      "mythen",
+      "grusel glücksrad",
+      "shorts"
+    ]
+  },
+  {
+    "channel": "kumpel",
+    "file": "videos/kumpelnoob-spickzettel.mp4",
+    "title": "47 Spickzettel für die Mathearbeit… 😳 #shorts",
+    "description": "Noob hat null gelernt. Also schreibt er 47 Spickzettel – im Ärmel, im Schuh, unter der Mütze. Bis 3 Uhr nachts. 📝\nAber dann sieht Frau Krause ALLES… und Noob ist cooked. Oder? 😅\n\nHast du schon mal einen Spickzettel geschrieben? 👇\n\n#noob #schule #mathe #spickzettel #lustig #animation #shorts",
+    "tags": [
+      "noob",
+      "schule",
+      "mathe",
+      "spickzettel",
+      "lustig",
+      "animation",
+      "shorts",
+      "deutsch"
+    ],
+    "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-spickzettel.mp4"
+  },
+  {
+    "channel": "kumpel",
+    "file": "videos/kumpelnoob-baba-jaga.mp4",
+    "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-baba-jaga.mp4",
+    "title": "BABA JAGA hat dich gesehen… du bist ultra cooked 😱 #shorts",
+    "description": "Das Grusel-Glücksrad dreht sich… und landet auf Baba Jaga. 🧙‍♀️\nEine Hütte auf Hühnerbeinen, ein Zaun aus Knochen – und Noob steht mit Oma Britta mitten im Wald. 🐔🦴\nWas kann sie? Und wie überlebst du sie? Schau bis zum Ende!\n\nWelches Monster soll als Nächstes ins Rad? 👇\n\n#babajaga #gruselig #horror #monster #noob #mythen #shorts",
+    "tags": [
+      "baba jaga",
+      "gruselig",
+      "horror",
+      "monster",
+      "noob",
+      "mythen",
+      "grusel glücksrad",
+      "shorts"
+    ]
+  },
+  {
+    "channel": "kumpel",
+    "file": "videos/kumpelnoob-perchta.mp4",
+    "url": "https://raw.githubusercontent.com/Theoree27/theoree/main/videos/kumpelnoob-perchta.mp4",
+    "title": "PERCHTA kommt in den Raunächten… du bist Mega-Giga-cooked 😱 #shorts",
+    "description": "Das Grusel-Glücksrad dreht sich… landet auf dem Kappa… und dreht sich von ALLEIN weiter. 🔔\nPerchta, die Hexe der Raunächte aus den Alpen: zwei Gesichter, ein Gänsefuß – und sie kontrolliert dein Zimmer. 🧹\nWas kann sie? Und wie überlebst du sie? Schau bis zum Ende!\n\nWelches Monster soll als Nächstes ins Rad? 👇\n\n#perchta #raunächte #gruselig #horror #monster #noob #mythen #shorts",
+    "tags": [
+      "perchta",
+      "raunächte",
+      "gruselig",
+      "horror",
+      "monster",
+      "noob",
+      "mythen",
+      "grusel glücksrad",
+      "alpen",
+      "shorts"
+    ]
+  }
 ]
